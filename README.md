@@ -116,11 +116,11 @@ Sie können sich unter mit mir verbinden
 ## **Latest Blog Posts**
 ### **Medium**
 <!-- MEDIUM:START -->
+- [Functional Verification Series 1: What Is Functional Verification and Why Does It Matter?](https://erickof.medium.com/functional-verification-series-1-what-is-functional-verification-and-why-does-it-matter-5670899f0da7?source=rss-1615d8d84c36------2)
 - [Where Consciousness, Biology, and Quantum Physics Meet: Orchestrated Objective Reduction by…](https://erickof.medium.com/where-consciousness-biology-and-quantum-physics-meet-orchestrated-objective-reduction-by-93dba7dc8369?source=rss-1615d8d84c36------2)
 - [Modern Linux Drivers 3: Adding ioctl &lpar;and a std::expected&rpar; to Char Device](https://erickof.medium.com/modern-linux-drivers-3-adding-ioctl-and-a-std-expected-to-char-device-2883e258c892?source=rss-1615d8d84c36------2)
 - [Modern Linux Drivers 2: Communicating with User Space &lpar;Char Device&rpar; using C++ Classes](https://erickof.medium.com/modern-linux-drivers-2-communicating-with-user-space-char-device-using-c-classes-1f1629a24023?source=rss-1615d8d84c36------2)
 - [C++23 Series: 1. Enter… “std::println”](https://erickof.medium.com/c-23-series-1-enter-std-println-6947917c1ba3?source=rss-1615d8d84c36------2)
-- [C++23 Series: 0. Is C++ still worth it in 2026?](https://erickof.medium.com/c-23-series-0-is-c-still-worth-it-in-2026-9aa08ed69b38?source=rss-1615d8d84c36------2)
 <!-- MEDIUM:END -->
 
 ### **DEV.TO**
